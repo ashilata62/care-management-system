@@ -1,5 +1,38 @@
+# Dependency folders
 node_modules/
+
+# Build outputs
 dist/
+dist.zip
+*.zip
+
+# Local environment and OS files
 .env
 .DS_Store
-*.zip
+Thumbs.db
+
+# Client requirements & documents (ignored for privacy/cleanliness)
+audit-requirements/
+document_information/
+document16/
+today requirement/
+project-docs/
+requirment_22_6/
+requirmentphotos15/
+rota-r2/
+
+# Documents & Analysis files
+*.pdf
+*.md
+
+# Local helper scratch scripts
+scratch/
+buildRemainingUIs.cjs
+check_flow.cjs
+createPlaceholders.cjs
+fix.cjs
+fix_menus.js
+lazy_fix.cjs
+patch_menus.cjs
+patch_menus2.js
+updateRoutes.cjs
