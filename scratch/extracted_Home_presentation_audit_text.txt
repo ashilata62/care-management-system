@@ -1,0 +1,306 @@
+Name of 
+Service
+:
+                                                                            
+Person 
+U
+ndertaking 
+A
+udit
+:
+Date of Audit
+:
+ 
+Total Score
+:
+More than 
+90
+ (90%) = OUTSTANDING
+More than 
+75
+ (
+75%) = GOOD
+More than 
+55
+ (55%) = REQUIRES IMPROVEMENT
+Below 
+55
+ (55%) = INADEQUATE (REQUIRES URGENT ATTENTION)
+**
+ALL NON-COMPLIANT AREAS NEED AN ACTION PLAN
+**
+Scoring: 
+1 
+for 
+Y
+es (
+fully met
+) and not applicable (NA)
+0 for No
+ 
+which includes
+ partially met
+ 
+         
+Item No.
+Audit Item
+Fully met (Yes) score 1
+Not applicable
+ (NA)
+ score 1
+Not fully met (No) score 0
+Comments
+Exterior
+First impressions of the environment are that it is clean
+.
+First impressions of the environment are that it is tidy.
+The entrance to the home is clearly signposted
+.
+The means for gaining entry, e.g. the doorbell, is clear.
+Parking is well signposted. 
+E
+xternal lighting 
+is 
+in working order and fit for purpose
+.
+T
+he signage for the home 
+is 
+clean and fit for purpose
+.
+T
+he bin area 
+is 
+screened effectively/out of view for visitors
+.
+Hall / reception area
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The furniture is clean, free from damage and suitable for purpose.
+T
+he reception 
+is 
+welcoming 
+to
+ guests
+.
+ 
+T
+he reception 
+is 
+odour free
+.
+On entry to the 
+service
+ 
+it is
+ apparent that people should wash or sanitise their hands and follow
+ any prevailing infection control measures. 
+T
+here 
+are 
+posters reminding people to not visit the service if unwell, e.g. if they have a cold
+.
+T
+he CQC registration, inspection certificate and liability insurance documents 
+are 
+on display in the entrance
+.
+All notices 
+are 
+framed or laminated
+, e.g. wipeable
+.
+T
+here 
+is 
+a place to leave comments and a notice about making complaints/comments/suggestions in the reception area
+.
+T
+here 
+is 
+a visitors
+’
+ book/device in use
+.
+A
+ll confidential information 
+is 
+locked away / not on view
+.
+ 
+Communal lounge(s), identify which audited: 
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The furniture is clean, free from damage and suitable for purpose.
+Th
+e area 
+is 
+odour free
+.
+The 
+lighting 
+is 
+in working order and fit for purpose
+.
+T
+here 
+are 
+drinks available for service users to access
+.
+T
+he area appear
+s
+ homely, rather than institutional
+.
+ 
+Communal dining room(s), identify which audited
+:
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The furniture is clean, free from damage and suitable for purpose.
+The area is odour free.
+The area appears homely, rather than institutional.
+Hallways, landings and corridors, identify which audited:
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The area is odour free.
+H
+allways 
+are 
+free from objects which would hinder 
+movement through them, e.g. 
+for 
+wheelchairs
+?
+F
+ire doors 
+are 
+free from obstructions
+.
+The lighting is in working order and fit for purpose.
+All notices 
+are 
+framed or laminated, e.g. wipeabl
+e.
+Stairs and stairwells
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+S
+tairs 
+are 
+free from objects which would hinder access to the fire exits etc
+.
+F
+ire doors 
+are 
+free from obstructions
+.
+T
+he 
+lighting 
+is 
+in working order and fit for purpose
+.
+Communal toilets, identify which audited: 
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The area is odour free.
+The fixtures and fittings, including moving and handling aids, are clean, free from damage and suitable for purpose.
+There is
+ enough additional stock without being overstocked, e.g. extra toilet roll and PPE if applicable
+.
+The extractor fan is clean, free from damage and suitable for purpose.
+I
+t is
+ free from other storage
+.
+Communal bathroom(s), identify which audited: 
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The area is odour free.
+The fixtures and fittings, 
+including moving and handling aids, are clean, 
+free from damage and suitable for purpose.
+There is enough additional stock without being overstocked, e.g. extra toilet roll and PPE if applicable.
+The extractor fan is clean, free from damage and suitable for purpose.
+It is
+ free of personal toiletries etc
+.
+It is 
+free from other storage
+.
+ 
+Bedroom
+(s), identify which audited:
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The room is odour free.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The furniture is clean, free from damage and suitable for purpose.
+A call bell is in situ and in working order.
+T
+he lighting 
+is 
+in working order and fit for purpose
+.
+The area appears homely, rather than institutional.
+The
+ windows 
+are 
+dressed appropriately
+.
+Ensuite(s), identify which audited:
+First impressions of the environment are that it is clean.
+First impressions of the environment are that it is tidy.
+The area is odour free.
+The fixtures and fittings, including moving and handling aids, are clean, free from damage and suitable for purpose.
+The extractor fan is clean, free from damage and suitable for purpose.
+It is
+ used to store appropriate items, e.g. personal toiletries, only
+.
+Treatment / clean utility / pharmacy 
+room
+The room is locked when not in use
+.
+The 
+area 
+is 
+visibly clean and tidy
+.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The area is odour free.
+Sluice / dirty utility room
+(s), identify where audited:
+The area is visibly clean and tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The area is odour free.
+Office
+(s), identify where audited: 
+The offices are locked when unoccupied. 
+The area is visibly clean and tidy.
+The flooring is clean, free from damage and suitable for purpose.
+The fixtures and fittings are clean, free from damage and suitable for purpose.
+The area is odour free.
+The lighting is in working order and fit for purpose.
+ 
+ACTION PLAN
+No.
+Required action
+Person responsible
+Date for completion
+Date reviewed
+ / manager’s signature
